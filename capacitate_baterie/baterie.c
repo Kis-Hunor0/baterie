@@ -2,12 +2,10 @@
 #include <stdlib.h>
 
 /*
-
 Iar apoi pentru fiecare tura sa afisezi in terminal si sa scrii intr-un fisier numarul turei si cat la suta 
 din baterie a ramas
 sa mai afiseze si o atentionare la 0% 5% 15% si 30%
 */
-
 int main()
 {
     FILE* fisier;
