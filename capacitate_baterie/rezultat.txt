@@ -1,0 +1,72 @@
+Numar de ture: 20
+Incarcata baterie initial: 70.000000
+
+Incarcata baterie ramasa: 66.666667
+Numarul turei: 1
+
+Incarcata baterie ramasa: 63.333333
+Numarul turei: 2
+
+Incarcata baterie ramasa: 60.000000
+Numarul turei: 3
+
+Incarcata baterie ramasa: 56.666667
+Numarul turei: 4
+
+Incarcata baterie ramasa: 53.333333
+Numarul turei: 5
+
+Incarcata baterie ramasa: 50.000000
+Numarul turei: 6
+
+Incarcata baterie ramasa: 46.666667
+Numarul turei: 7
+
+Incarcata baterie ramasa: 43.333333
+Numarul turei: 8
+
+Incarcata baterie ramasa: 40.000000
+Numarul turei: 9
+
+Incarcata baterie ramasa: 36.666667
+Numarul turei: 10
+
+Incarcata baterie ramasa: 33.333333
+Numarul turei: 11
+
+Incarcata baterie ramasa: 30.000000
+Numarul turei: 12
+Bateria sub 30%
+
+Incarcata baterie ramasa: 26.666667
+Numarul turei: 13
+Bateria sub 30%
+
+Incarcata baterie ramasa: 23.333333
+Numarul turei: 14
+Bateria sub 30%
+
+Incarcata baterie ramasa: 20.000000
+Numarul turei: 15
+Bateria sub 30%
+
+Incarcata baterie ramasa: 16.666667
+Numarul turei: 16
+Bateria sub 30%
+
+Incarcata baterie ramasa: 13.333333
+Numarul turei: 17
+Baterie sub 15%
+
+Incarcata baterie ramasa: 10.000000
+Numarul turei: 18
+Baterie sub 15%
+
+Incarcata baterie ramasa: 6.666667
+Numarul turei: 19
+Baterie sub 15%
+
+Incarcata baterie ramasa: 3.333333
+Numarul turei: 20
+Batria sub 5%
+

@@ -1,11 +1,9 @@
-#include<main.h>
-#include"baterie.c"
+#include <stdio.h>
+#include "C:\baterie\capacitate_baterie\Baterie\baterie.h"
 
 int main(void)
 {
 
-    printf (Baterie(void));
-
-
+    Baterie();
     return 0;
 }

@@ -9,17 +9,17 @@ int Baterie(void)
 
     if(fisier == NULL)
     {
-        perror("eror la fisier");
+        perror("nu sa deschis fisier");
         return 1;
     }
 
     double capacitate_baterie;  //   float - "%f"
     
-    double incarcata_baterie;
+    double incarcata_baterie;  
     
-    double numar_ture;             //  int - "%d"
+    int numar_ture;             // "%d"
     
-    double durata_turei_secunde;
+    int durata_turei_secunde;
     
     double durata_turei_ore;
     
@@ -31,9 +31,9 @@ int Baterie(void)
    
     printf("Incarcare baterie (%%) : ");
     scanf("%lf", &incarcata_baterie);
-    if(incarcata_baterie < 0 || incarcata_bateroe > 100)
+    if(incarcata_baterie < 0 || incarcata_baterie > 100)
     {
-        return 0;
+        return 1;
     }
 
     printf("Numar de ture: ");

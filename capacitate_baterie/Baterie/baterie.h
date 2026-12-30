@@ -1,8 +1,6 @@
-    #ifndef BATERIE_H
-    #define BATERIE_H
-    
-    #include <baterie.c>
-    
-    int Baterie(void);
-    
-    #endif
+#ifndef BATERIE_H
+#define BATERIE_H
+
+int Baterie(void);
+
+#endif

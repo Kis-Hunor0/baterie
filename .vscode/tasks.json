@@ -7,7 +7,8 @@
             "command": "C:\\msys64\\ucrt64\\bin\\gcc.exe",
             "args": [
                 "-g",
-                "${workspaceFolder}\\capacitate_baterie\\baterie.c",
+                "${workspaceFolder}\\capacitate_baterie\\Src\\main.c",
+                "${workspaceFolder}\\capacitate_baterie\\Baterie\\baterie.c",
                 "-o",
                 "${workspaceFolder}\\capacitate_baterie\\baterie.exe"
             ],
