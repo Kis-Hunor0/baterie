@@ -1,6 +1,6 @@
 #include <stdio.h>
 #include <stdlib.h> // pentru fisier
-#include "baterie.h"
+#include "baterie_I.h"
 
 int Baterie(void)
 {

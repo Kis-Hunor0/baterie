@@ -7,3 +7,6 @@ int main(void)
     Baterie();
     return 0;
 }
+
+
+// New-Item -Path .gitignore -ItemType File   - pentru .gitignore
