@@ -1,10 +1,10 @@
 #include<main.h>
-#include<baterie.c>
+#include"baterie.c"
 
-int main()
+int main(void)
 {
 
-    printf (Baterie);
+    printf (Baterie(void));
 
 
     return 0;

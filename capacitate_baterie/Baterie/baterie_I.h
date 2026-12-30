@@ -1,5 +1,5 @@
-#ifndef _BATERIE_I_H
-#define _BATERIE_I_H
+#ifndef _BATERIE_I_H_
+#define _BATERIE_I_H_
 
 
 #endif

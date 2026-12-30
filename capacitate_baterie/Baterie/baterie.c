@@ -2,16 +2,39 @@
 #include <stdlib.h> // pentru fisier
 #include "baterie.h"
 
-int Baterie()
+int Baterie(void)
 {
     FILE* fisier;
     fisier=fopen("rezultat.txt","w");  // w - clear file 
 
+    if(fisier == NULL)
+    {
+        perror("eror la fisier");
+        return 1;
+    }
+
+    double capacitate_baterie;  //   float - "%f"
+    
+    double incarcata_baterie;
+    
+    double numar_ture;             //  int - "%d"
+    
+    double durata_turei_secunde;
+    
+    double durata_turei_ore;
+    
+    double consum_mediu_putere; //  double - "%lf"
+
+
     printf("Capacitate baterie (kWh) : ");
     scanf("%lf", &capacitate_baterie);
-    
+   
     printf("Incarcare baterie (%%) : ");
     scanf("%lf", &incarcata_baterie);
+    if(incarcata_baterie < 0 || incarcata_bateroe > 100)
+    {
+        return 0;
+    }
 
     printf("Numar de ture: ");
     scanf("%d", &numar_ture);
@@ -24,9 +47,16 @@ int Baterie()
     printf("Consum mediu de putere (kW) : ");
     scanf("%lf", &consum_mediu_putere);
 
+
     fprintf(fisier, "Numar de ture: %d\n", numar_ture);
     fprintf(fisier, "Incarcata baterie initial: %f\n", incarcata_baterie);
     fprintf(fisier,"\n");
+
+    double energie_tura=consum_mediu_putere*durata_turei_ore;
+    
+    double incarcata_baterie_ramasa=incarcata_baterie;
+    
+    double energie_ramasa=capacitate_baterie*(incarcata_baterie/100);
 
     for(int i=1;i<=numar_ture; i++)
     {
